@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meet Pithadia</title>
+<meta name="description" content="Meet Pithadia, backend engineer in Mumbai. Data pipelines, distributed systems and LLM agents.">
+<meta property="og:title" content="Meet Pithadia">
+<meta property="og:description" content="Backend engineer in Mumbai. Data pipelines, distributed systems and LLM agents.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23000'/%3E%3Cpath d='M3 3h4v4H3zM9 3h4v4H9zM3 9h4v4H3z' fill='%23ff8552'/%3E%3C/svg%3E">
+<script>try{if(localStorage.theme==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="columns">
+
+  <!-- 1. INTRO -->
+  <div class="column" tabindex="0" role="region" aria-label="Intro">
+    <div class="ticker" data-label="Currently:" data-text="Making pipelines survive their servers"></div>
+
+    <figure class="demo">
+      <canvas id="sim" role="img" aria-label="Animation of nine workflows saving a checkpoint after every step"></canvas>
+      <figcaption>
+        <span id="sim-status" role="status">Every step is checkpointed.</span>
+        <button type="button" id="kill">Kill the server</button>
+      </figcaption>
+    </figure>
+
+    <section>
+      <h2>Intro</h2>
+      <div class="prose">
+        <h1>I am <strong>Meet Pithadia</strong>, a backend engineer in Mumbai.</h1>
+        <p>I build data pipelines, distributed systems and LLM agents, mostly in Java, Go, Python and TypeScript.</p>
+        <p>Currently working on DataDesk at <strong>ISS STOXX</strong>.</p>
+      </div>
+    </section>
+
+    <div class="wave"></div>
+
+    <section>
+      <h2>Links</h2>
+      <ul class="links">
+        <li><a href="https://github.com/meetp90">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/meet-pithadia">LinkedIn</a></li>
+        <li><a href="mailto:meetpithadia14@gmail.com">meetpithadia14@gmail.com</a></li>
+      </ul>
+    </section>
+  </div>
+
+  <!-- 2. PROJECTS: use <a class="item" href="..."> when there is a link, <div class="item"> when there isn't -->
+  <div class="column" tabindex="0" role="region" aria-label="Projects">
+    <section>
+      <h2>Projects</h2>
+      <a class="item" href="https://github.com/meetp90/harness">
+        <span class="row"><span>Agent Harness</span><span class="tag">Go</span></span>
+        <span class="note">An agent runtime that picks up mid-workflow after its server is killed</span>
+      </a>
+      <div class="item">
+        <span class="row"><span>Agents API</span><span class="tag">LangGraph</span></span>
+        <span class="note">An LLM agent that does root-cause analysis with five MongoDB retrieval tools</span>
+      </div>
+      <div class="item">
+        <span class="row"><span>Resume–Job Matching Engine</span><span class="tag">Python</span></span>
+        <span class="note">Vector search and a skill graph score the match, then an LLM explains the gaps</span>
+      </div>
+      <div class="item">
+        <span class="row"><span>RAG Document Q&amp;A</span><span class="tag">Python</span></span>
+        <span class="note">Hybrid search over your documents, with guardrails on the answers</span>
+      </div>
+      <div class="item">
+        <span class="row"><span>Sanjeevni Health</span><span class="tag">Flask</span></span>
+        <span class="note">A web app that estimates heart rate, SpO2 and stress from a phone camera</span>
+      </div>
+    </section>
+
+    <div class="wave"></div>
+
+    <section>
+      <h2>Inside Agent Harness</h2>
+      <div class="prose">
+        <p>LLM tool-calling loops run for a long time, and servers don't always last that long. The harness uses DBOS to checkpoint each step to PostgreSQL, so a restarted server resumes where it stopped.</p>
+        <p>It also does multi-agent handoff, parallel investigators under a supervisor, human approval, memory compaction and sandboxed JS execution with hard timeouts.</p>
+        <p>A React inspector streams every agent event over WebSockets.</p>
+        <p><a href="https://github.com/meetp90/harness">Read the code</a></p>
+      </div>
+    </section>
+  </div>
+
+  <!-- 3. WORK -->
+  <div class="column" tabindex="0" role="region" aria-label="Work">
+    <section>
+      <h2>Work</h2>
+      <div class="job">
+        <h3>ISS STOXX</h3>
+        <p class="note">SDE 2, DataDesk<br>Jul 2024 – Present</p>
+        <ul>
+          <li>Designed and built the event-driven ingestion pipeline: Kafka notifications in, about 60 GB of JSON per drop through Java Micronaut services.</li>
+          <li>Took derived-metrics processing from 20 minutes to 5 with reactive, parallel processing and memory tuning.</li>
+          <li>Runs the stages as Argo Workflows on Kubernetes, with idempotent steps, retries and Grafana alerting.</li>
+          <li>Cut deployment time by 40% with Argo CD and Docker.</li>
+          <li>Led the move from legacy Ruby scripts to Java microservices.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <h3>Earnest Fintech</h3>
+        <p class="note">Software Development Intern<br>Oct 2023 – Jun 2024</p>
+        <ul>
+          <li>Built Node.js services and PostgreSQL schemas for financial transactions, and helped the founders shape the platform.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <h3>FMX Proptech</h3>
+        <p class="note">Software Development Intern<br>Jul 2023 – Oct 2023</p>
+        <ul>
+          <li>Built Flask APIs on PostgreSQL and MongoDB for a facility-management platform, and moved its services to Docker.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <h3>Antenna Ventures</h3>
+        <p class="note">Software Development Intern<br>Aug 2022 – Mar 2023</p>
+        <ul>
+          <li>Shipped React and Node.js features for a ticket-booking product, including payments, Google Maps and Firebase.</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <!-- 4. TOOLS + EDUCATION -->
+  <div class="column" tabindex="0" role="region" aria-label="Tools and education">
+    <section>
+      <h2>Tools</h2>
+      <dl>
+        <dt>Languages</dt><dd>Java, Go, Python, TypeScript, JavaScript, SQL, Ruby</dd>
+        <dt>Backend</dt><dd>Spring Boot, Micronaut, Node.js, Express, Flask, Kafka, gRPC</dd>
+        <dt>Data</dt><dd>PostgreSQL, MySQL, MongoDB, Redis, FAISS, Firebase</dd>
+        <dt>Agents</dt><dd>LangChain, LangGraph, DBOS, RAG, tool calling, LLM-as-judge</dd>
+        <dt>Infrastructure</dt><dd>Kubernetes, Docker, Argo CD, Argo Workflows, AWS, GCP, Jenkins, Grafana</dd>
+      </dl>
+    </section>
+
+    <div class="wave"></div>
+
+    <section>
+      <h2>Education</h2>
+      <div class="item">
+        <span>B.Tech, Computer Engineering</span>
+        <span class="note">Dwarkadas J. Sanghvi College of Engineering<br>2021 – 2024, CGPA 9.5/10</span>
+      </div>
+      <div class="item">
+        <span>Diploma, Computer Engineering</span>
+        <span class="note">VES Polytechnic<br>2018 – 2021, 96.69%</span>
+      </div>
+    </section>
+
+    <div class="wave"></div>
+
+    <section>
+      <h2>Certificates</h2>
+      <div class="item"><span>Accelerated Computing with CUDA</span><span class="note">NVIDIA</span></div>
+      <div class="item"><span>Cloud Engineering Certificate</span><span class="note">Google Cloud</span></div>
+    </section>
+  </div>
+</main>
+
+<div class="controls">
+  <button type="button" id="pause" aria-label="Pause animations"><svg viewBox="0 0 12 12" width="12" height="12" fill="currentColor" aria-hidden="true"><path class="i-pause" d="M3 2h2v8H3zM7 2h2v8H7z"/><path class="i-play" d="M3 1.5v9L10.5 6z"/></svg></button>
+  <button type="button" id="theme" aria-label="Switch colour theme"><span class="dot"></span></button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
